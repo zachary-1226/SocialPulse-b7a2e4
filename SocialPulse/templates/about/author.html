@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}
+  关于作者
+{% endblock %}
+
+{% block content %}
+<div class="row tm-row tm-mb-45">
+  <div class="col-12">
+    <hr class="tm-hr-primary tm-mb-55">
+      <img src="{% static 'img/img_about.jpg' %}" alt="Image" class="img-fluid">
+  </div>
+</div>
+<div class="row tm-row tm-mb-40">
+  <div class="col-12">
+    <div class="mb-4">
+      <h1 class="pt-2 tm-mb-40 tm-color-primary tm-post-title">关于作者</h1>
+      <p>Zachary 的个人空间。这里记录了开发历程与项目思考。</p>
+    </div>
+  </div>
+</div>
+{% endblock %}

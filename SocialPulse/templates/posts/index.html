@@ -1,0 +1,18 @@
+﻿{% extends 'base.html' %}
+{% load cache %}
+{% block title %}
+  Последние обновления на сайте
+{% endblock %}
+
+{% block content %}
+  {# <h1>Последние обновления на сайте</h1> #}
+  {% include 'posts/includes/switcher.html' %}
+  {% cache 20 index_page request.get_full_path %}
+  <div class="row tm-row">
+    {% for post in page_obj %}
+      {% include 'posts/includes/post_list.html' %}
+    {% endfor %}
+  </div>
+  {% endcache %}
+  {% include 'posts/includes/paginator.html' %}
+{% endblock %}
